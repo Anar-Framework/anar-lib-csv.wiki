@@ -1,9 +1,8 @@
 
 
-<a name="examples"></a>
 ## Examples
 
-<a name="csvparser"></a>
+
 ### CsvParser
 
 ```java
@@ -27,8 +26,6 @@ line = getNextLine();
 List<String> lsToks = p2.parse();
 ```
 
-<br>
-<a name="csvreader"></a>
 ### CsvReader
 
 ```java
@@ -51,8 +48,6 @@ while ((toks = csvr.readNext()) != null) {
 }
 ```
 
-<br>
-<a name="csvwriter"></a>
 ### CsvWriter
 
 ```java
@@ -79,8 +74,7 @@ String result = sw.toString();
 assertEquals("Foo\tBar's\tBaz\n", result);
 ```
 
-<br>
-<a name="tables_to_csv"></a>
+
 ### Dump SQL tables to CSV
 
 ```java
@@ -89,8 +83,7 @@ java.sql.ResultSet myResultSet = ....
 writer.writeAll(myResultSet, includeHeaders);
 ```
 
-<br>
-<a name="csv_to_beans"></a>
+
 ### Bind CSV to a Java bean
 
 ```java
