@@ -1,5 +1,29 @@
 ### CsvReader
 
+
+the separator or delimiter, the escape char and the quote char are configurable.
+
+this library preserve many of the nice configurable options, changes a few to be more consistent or sensible and adds a number of new ones.  Here is a full listing of the options and their defaults:
+
+
+    |----------------------------+---------|
+    | Option                     | Default |
+    |----------------------------+---------|
+    | separator                  | `,`     |
+    | quoteChar                  | `"`     |
+    | escapeChar                 | `\`     |
+    | trimWhitespace             | false   |
+    | allowUnbalancedQuotes      | false   |
+    | retainOuterQuotes          | false   |
+    | alwaysQuoteOutput          | false   |
+    | strictQuotes               | false   |
+    | retainEscapeChars          | true    |
+    | multiline                  | false   |
+    | supportRfc4180QuotedQuotes | false   |
+    | threadSafe                 | false   |
+    |----------------------------+---------|
+
+
 ```java
 // create CsvReader with default CsvParser and skips no header lines
 FileReader fr = new FileReader("src/test/resources/basic.csv");
